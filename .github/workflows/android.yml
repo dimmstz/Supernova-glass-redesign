@@ -2,7 +2,7 @@ name: Android CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, chatgpt]
     tags: ['v*']
   pull_request:
     branches: [main]
