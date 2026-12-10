@@ -1,6 +1,7 @@
 package com.supernova.launcher.notification
 
 import android.app.Notification
+import android.annotation.SuppressLint
 import android.Manifest
 import android.content.pm.PackageManager
 import android.os.Build
@@ -25,6 +26,7 @@ object BadgeTestNotification {
 
     // False when Supernova may not post notifications (the permission, or
     // the user switched them off for the app).
+    @SuppressLint("MissingPermission")
     fun post(context: Context): Boolean {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
